@@ -1,353 +1,387 @@
-# 🐍 Séance 4 — Python Pratique (sans fonctions)
-
-> **Objectif :** Consolider toutes les bases vues jusqu'ici à travers des exercices progressifs.  
-> **Thèmes couverts :** variables, input, conditions, boucles, random, listes, logique complète.
+# 🤖 Séance — Découverte de l'Intelligence Artificielle
+### ⏱️ Durée : 3 heures
 
 ---
 
-## 🧠 Rappel Général *(5–10 min)*
+## 📅 Plan de la séance
 
-### Variables
-Stocker une valeur.
-```python
-age = 14
-nom = "Ali"
+| Durée | Partie | Contenu |
+|-------|--------|---------|
+| 30 min | 🧠 C'est quoi l'IA ? | Explication simple + discussion |
+| 30 min | 🔍 Comment ça marche ? | Les grands concepts |
+| 15 min | ☕ Pause | — |
+| 45 min | 🎮 ML for Kids | Il entraîne une vraie IA |
+| 15 min | ☕ Pause | — |
+| 45 min | 🛠️ Mini projet | Il crée son propre modèle |
+
+---
+
+---
+
+# 🧠 PARTIE 1 — C'est quoi l'IA ? *(30 min)*
+
+---
+
+## La question de départ
+
+> Pose-lui cette question :  
+> *"Est-ce que tu as déjà parlé à une IA ?"*
+
+Laisse-le répondre — il va sûrement parler de :
+- **ChatGPT** → "je lui pose des questions"
+- **Alexa / Siri** → "je lui parle et elle répond"
+- **Les jeux vidéo** → "les ennemis bougent tout seuls"
+
+---
+
+## L'explication simple
+
+### L'IA c'est quoi ?
+
+> Une **Intelligence Artificielle** c'est un programme qui **apprend tout seul** à faire des choses, comme un humain apprend de ses erreurs.
+
+### La différence avec un programme normal
+
+```
+Programme normal :
+On lui dit EXACTEMENT quoi faire
+→ si score > 10 : afficher "Gagné"
+
+Programme IA :
+On lui montre des EXEMPLES
+→ il apprend TOUT SEUL la règle
 ```
 
-### Input
-Récupérer des informations de l'utilisateur.
-```python
-age = int(input("Age : "))
-```
+### Un exemple concret pour lui
 
-### Conditions
-Prendre une décision.
-```python
-if age >= 18:
-    print("Majeur")
-else:
-    print("Mineur")
-```
+> *"Tu sais reconnaître un chat sur une photo, non ?  
+> Personne t'a donné une liste de règles.  
+> Tu as juste vu des milliers de chats dans ta vie.  
+> L'IA fait pareil — on lui montre des milliers de photos  
+> et elle apprend toute seule ce qu'est un chat."*
 
-### Boucle `for`
-Répéter un nombre de fois défini.
-```python
-for i in range(5):
-    print(i)
-```
+---
 
-### Boucle `while`
-Répéter tant qu'une condition est vraie.
-```python
-while x < 5:
-    x += 1
-```
+## Les IA qu'il connaît déjà
 
-### Listes
-Stocker plusieurs valeurs.
-```python
-notes = [12, 15, 18]
-notes.append(20)
+| IA | Ce qu'elle fait |
+|----|----------------|
+| 🤖 ChatGPT | Répond à des questions, écrit du texte |
+| 🎵 Spotify | Devine quelle musique tu vas aimer |
+| 📸 Google Photos | Reconnaît les visages sur les photos |
+| 🎮 Jeux vidéo | Les ennemis qui réagissent à tes actions |
+| 🚗 GPS | Prédit les embouteillages |
+| 📱 Face ID | Reconnaît ton visage pour déverrouiller |
+
+---
+
+## Questions à lui poser *(discussion)*
+
+- *"Tu penses que l'IA est plus intelligente qu'un humain ?"*
+- *"Est-ce que l'IA peut se tromper ?"*
+- *"C'est qui qui a créé l'IA ?"*
+- *"Est-ce que l'IA a des sentiments ?"*
+
+> Pas de bonne ou mauvaise réponse — l'objectif c'est qu'il réfléchisse !
+
+---
+
+---
+
+# 🔍 PARTIE 2 — Comment ça marche ? *(30 min)*
+
+---
+
+## Les 3 étapes d'une IA
+
+```
+ÉTAPE 1 — On lui donne des exemples
+         (des milliers de photos, textes, sons...)
+              ↓
+ÉTAPE 2 — Elle s'entraîne
+         (elle cherche des ressemblances)
+              ↓
+ÉTAPE 3 — Elle peut répondre seule
+         (elle prédit sur de nouveaux exemples)
 ```
 
 ---
 
-## 🟢 Exercices Faciles
+## Analogie avec le sport ⚽
 
-### Exercice 1 — Bonjour !
-Demander un prénom et afficher `"Bonjour prénom"`.
+> *"Imagine que tu apprends à tirer au but.  
+> Au début tu rates. Tu essaies encore. Tu rates moins.  
+> Au bout de 1000 tirs tu es bon.  
+> L'IA c'est pareil — elle s'entraîne des millions de fois  
+> jusqu'à devenir très bonne."*
 
-<details>
-<summary>✅ Correction</summary>
+---
 
-```python
-prenom = input("Prenom : ")
-print("Bonjour", prenom)
+## Les 3 grands types d'IA
+
+### 1. Reconnaitre des images 📸
+> L'IA regarde une photo et dit ce qu'elle voit.  
+> Exemple : Google Photos qui reconnaît les visages.
+
+### 2. Comprendre le texte 📝
+> L'IA lit une phrase et comprend ce que ça veut dire.  
+> Exemple : ChatGPT qui répond à tes questions.
+
+### 3. Reconnaitre les sons 🎵
+> L'IA écoute un son et dit ce que c'est.  
+> Exemple : Siri qui comprend ta voix.
+
+---
+
+## Ce que l'IA ne sait PAS faire
+
+> Il est important qu'il comprenne les limites !
+
+- ❌ L'IA ne **ressent** rien (pas de sentiments)
+- ❌ L'IA peut se **tromper** (surtout avec peu d'exemples)
+- ❌ L'IA ne **comprend** pas vraiment (elle reconnait des patterns)
+- ❌ L'IA ne peut pas faire ce qu'on ne lui a pas **appris**
+
+---
+
+---
+
+# ☕ PAUSE *(15 min)*
+
+---
+
+---
+
+# 🎮 PARTIE 3 — ML for Kids *(45 min)*
+
+## 🔗 Ouvre ce lien : [https://machinelearningforkids.co.uk](https://machinelearningforkids.co.uk)
+
+---
+
+## C'est quoi ML for Kids ?
+
+> Un site fait **exprès pour les enfants** pour entraîner une vraie IA.  
+> On lui donne des exemples → elle apprend → on la teste.  
+> Pas besoin de coder — tout est visuel !
+
+---
+
+## Étape 1 — Créer un compte
+
+> Clique sur **"Get started !"**  
+> Clique sur **"Try it now without registering"** (sans inscription)
+
+---
+
+## Étape 2 — Créer un projet
+
+> Clique sur **"+ Add a new project"**
+
+Remplis comme ça :
 ```
-</details>
-
----
-
-### Exercice 2 — Carré d'un nombre
-Demander un nombre et afficher son carré.
-
-<details>
-<summary>✅ Correction</summary>
-
-```python
-n = int(input("Nombre : "))
-print(n * n)
+Name        :  Emotions
+Recognising :  text
+Language    :  Any language
 ```
-</details>
+
+> Clique sur **"Create"**
 
 ---
 
-### Exercice 3 — Compter jusqu'à 10
-Afficher les nombres de 1 à 10.
+## Étape 3 — Entraîner l'IA
 
-<details>
-<summary>✅ Correction</summary>
+> Clique sur ton projet → clique sur **"Train"**
 
-```python
-for i in range(1, 11):
-    print(i)
+### On va créer 3 catégories :
+
+---
+
+### Catégorie 1 — 😊 CONTENT
+
+> Clique sur **"Add new label"** → tape `content`  
+> Clique sur **"Add example"** et ajoute ces phrases une par une :
+
 ```
-</details>
-
----
-
-### Exercice 4 — Majeur ou mineur
-Demander un âge et afficher `"Majeur"` ou `"Mineur"`.
-
-<details>
-<summary>✅ Correction</summary>
-
-```python
-age = int(input("Age : "))
-
-if age >= 18:
-    print("Majeur")
-else:
-    print("Mineur")
+Je suis super heureux aujourd'hui !
+C'est la meilleure journée de ma vie
+J'adore ça, c'est trop bien !
+Je suis tellement content !
+Ouais ! C'est fantastique !
+C'est génial, j'adore !
+Je suis aux anges
+Trop cool, j'aime vraiment ça
+Je rigole tout le temps aujourd'hui
+C'est le plus beau jour de ma vie
 ```
-</details>
 
 ---
 
-### Exercice 5 — Parcourir une liste
-Créer une liste `[1, 2, 3, 4, 5]` et afficher chaque nombre.
+### Catégorie 2 — 😢 TRISTE
 
-<details>
-<summary>✅ Correction</summary>
+> Clique sur **"Add new label"** → tape `triste`  
+> Ajoute ces phrases :
 
-```python
-liste = [1, 2, 3, 4, 5]
-for n in liste:
-    print(n)
 ```
-</details>
-
----
-
-## 🟡 Exercices Moyens
-
-### Exercice 6 — Nombres pairs
-Afficher les nombres pairs de 1 à 20.
-
-<details>
-<summary>✅ Correction</summary>
-
-```python
-for i in range(1, 21):
-    if i % 2 == 0:
-        print(i)
+Je suis vraiment triste aujourd'hui
+Ça me fait de la peine
+Je pleure tellement
+Je me sens tout seul
+C'est nul, je suis malheureux
+Je n'ai pas envie de faire quoi que ce soit
+Je me sens vraiment mal
+C'est trop triste
+J'ai envie de pleurer
+Tout va mal aujourd'hui
 ```
-</details>
 
 ---
 
-### Exercice 7 — Remplir une liste
-Demander 5 nombres et les stocker dans une liste.
+### Catégorie 3 — 😡 EN COLÈRE
 
-<details>
-<summary>✅ Correction</summary>
+> Clique sur **"Add new label"** → tape `en colere`  
+> Ajoute ces phrases :
 
-```python
-nombres = []
-
-for i in range(5):
-    n = int(input("Nombre : "))
-    nombres.append(n)
-
-print(nombres)
 ```
-</details>
-
----
-
-### Exercice 8 — Somme d'une liste
-Afficher la somme de tous les éléments d'une liste.
-
-<details>
-<summary>✅ Correction</summary>
-
-```python
-liste = [4, 6, 2, 8]
-somme = 0
-
-for n in liste:
-    somme += n
-
-print(somme)
+Je suis tellement énervé !
+Ça m'énerve vraiment !
+C'est nul, je suis furieux
+Je ne supporte plus ça
+C'est trop injuste !
+Je suis en rage !
+Ça m'agace vraiment
+Je suis vraiment fâché
+C'est insupportable !
+J'en ai marre de tout !
 ```
-</details>
 
 ---
 
-### Exercice 9 — Deviner le nombre *(1 tentative)*
-Deviner un nombre aléatoire entre 1 et 10 en une seule tentative.
+## Étape 4 — Lancer l'entraînement
 
-<details>
-<summary>✅ Correction</summary>
+> Clique sur **"Learn & Test"**  
+> Clique sur **"Train new machine learning model"**  
+> Attends 30 secondes...
 
-```python
-import random
-secret = random.randint(1, 10)
+---
 
-n = int(input("Devine : "))
+## Étape 5 — Tester l'IA !
 
-if n == secret:
-    print("Bravo")
-else:
-    print("Perdu")
+> Une fois entraînée, tape des phrases dans la boîte et regarde ce qu'elle répond !
+
+### Phrases de test à essayer
+
 ```
-</details>
+Je suis super content de te voir !
+→ Réponse attendue : content
 
----
+Je pleure depuis ce matin
+→ Réponse attendue : triste
 
-### Exercice 10 — Maximum d'une liste
-Afficher le plus grand nombre d'une liste **sans utiliser `max()`**.
+Je veux tout casser tellement je suis énervé
+→ Réponse attendue : en colere
 
-<details>
-<summary>✅ Correction</summary>
+C'est une belle journée
+→ Que va-t-elle répondre ? 🤔
 
-```python
-liste = [3, 8, 2, 10, 5]
-maxi = liste[0]
-
-for n in liste:
-    if n > maxi:
-        maxi = n
-
-print(maxi)
+Je mange une pizza
+→ Que va-t-elle répondre ? 🤔
 ```
-</details>
 
 ---
 
-## 🔴 Exercices Difficiles
+## Questions à discuter après les tests
 
-### Exercice 11 — Nombre mystère infini
-Deviner le nombre aléatoire avec autant de tentatives que nécessaire (boucle infinie).
+- *"Elle s'est trompée sur quelle phrase ?"*
+- *"Pourquoi elle s'est trompée tu crois ?"*
+- *"Comment on pourrait l'améliorer ?"*
 
-<details>
-<summary>✅ Correction</summary>
+> **La réponse :** en ajoutant plus d'exemples d'entraînement !
 
-```python
-import random
-secret = random.randint(1, 20)
+---
 
-while True:
-    n = int(input("Devine : "))
-    if n == secret:
-        print("Gagné !")
-        break
+---
+
+# ☕ PAUSE *(15 min)*
+
+---
+
+---
+
+# 🛠️ PARTIE 4 — Mini projet : Son propre modèle *(45 min)*
+
+---
+
+## La consigne
+
+> Maintenant c'est lui qui décide de tout !  
+> Il crée un nouveau projet IA sur ML for Kids avec **son propre thème**.
+
+---
+
+## Les idées de thèmes
+
+| Thème | Catégories |
+|-------|-----------|
+| 🍕 Nourriture | `bon` / `pas bon` |
+| ⚽ Foot | `victoire` / `défaite` / `nul` |
+| 🎮 Jeux vidéo | `facile` / `difficile` |
+| 🌤️ Météo | `soleil` / `pluie` / `neige` |
+| 😴 Fatigue | `fatigué` / `en forme` |
+
+---
+
+## Les étapes à suivre tout seul
+
 ```
-</details>
-
----
-
-### Exercice 12 — Somme jusqu'à 0
-Demander des nombres jusqu'à ce que l'utilisateur tape `0`, puis afficher la somme.
-
-<details>
-<summary>✅ Correction</summary>
-
-```python
-somme = 0
-
-while True:
-    n = int(input("Nombre (0 pour stop) : "))
-    if n == 0:
-        break
-    somme += n
-
-print(somme)
+1. Créer un nouveau projet sur ML for Kids
+2. Choisir son thème
+3. Créer 2 ou 3 catégories
+4. Ajouter au moins 8 exemples par catégorie
+5. Entraîner le modèle
+6. Tester avec ses propres phrases
+7. Présenter son IA
 ```
-</details>
 
 ---
 
-### Exercice 13 — Moyenne aléatoire
-Créer une liste de 10 nombres aléatoires et afficher leur moyenne.
+## Présentation finale *(5 min)*
 
-<details>
-<summary>✅ Correction</summary>
-
-```python
-import random
-liste = []
-
-for i in range(10):
-    liste.append(random.randint(1, 20))
-
-print(sum(liste) / len(liste))
-```
-</details>
+> À la fin, il présente son IA comme un vrai scientifique :
+> - Comment il s'appelle son projet ?
+> - C'est quoi les catégories ?
+> - Est-ce qu'elle se trompe parfois ?
+> - Comment il pourrait l'améliorer ?
 
 ---
 
-### Exercice 14 — Compter les grands nombres
-Afficher combien de nombres sont supérieurs à 10 dans une liste.
+---
 
-<details>
-<summary>✅ Correction</summary>
+# 🧠 Bilan de la séance
 
-```python
-liste = [5, 12, 18, 3, 20, 9]
-compteur = 0
+## Ce qu'on a appris
 
-for n in liste:
-    if n > 10:
-        compteur += 1
+| Notion | Ce que ça veut dire |
+|--------|-------------------|
+| Intelligence Artificielle | Programme qui apprend tout seul |
+| Entraînement | Donner des exemples à l'IA |
+| Modèle | L'IA après son entraînement |
+| Prédiction | La réponse que donne l'IA |
+| Erreur | Quand l'IA se trompe |
 
-print(compteur)
-```
-</details>
+## Les grandes idées à retenir
+
+- ✅ L'IA apprend grâce à des **exemples**
+- ✅ Plus il y a d'exemples → plus elle est **précise**
+- ✅ L'IA peut se **tromper**
+- ✅ L'IA n'a pas de **sentiments**
+- ✅ C'est des **humains** qui créent et entraînent les IA
 
 ---
 
-### Exercice 15 ⭐⭐⭐ — Jeu complet avec tentatives
-Jeu de devinette avec **5 tentatives** et les indices `"Trop petit"` / `"Trop grand"`.
+# 🔜 Pour aller plus loin à la maison
 
-<details>
-<summary>✅ Correction</summary>
-
-```python
-import random
-secret = random.randint(1, 50)
-tentatives = 5
-
-while tentatives > 0:
-    n = int(input("Devine (1-50) : "))
-
-    if n == secret:
-        print("Bravo, tu as trouvé !")
-        break
-    elif n < secret:
-        print("Trop petit")
-    else:
-        print("Trop grand")
-
-    tentatives -= 1
-
-if tentatives == 0:
-    print("Perdu ! C'était", secret)
-```
-</details>
-
----
-
-## 🎯 Bilan de la séance
-
-| Niveau | Exercices | Concepts clés |
-|--------|-----------|---------------|
-| 🟢 Facile | 1 à 5 | variables, input, for, if, liste |
-| 🟡 Moyen | 6 à 10 | modulo, append, random, algorithme max |
-| 🔴 Difficile | 11 à 15 | while, break, accumulation, logique complète |
-
----
-
-## 🔜 Prochaine séance
-
-**Dictionnaires + Fonctions + Mini-jeu complet** 🚀
+| Site | Lien | Pour quoi |
+|------|------|-----------|
+| 🤖 ML for Kids | [machinelearningforkids.co.uk](https://machinelearningforkids.co.uk) | Créer d'autres modèles IA |
+| 🎮 Quick Draw | [quickdraw.withgoogle.com](https://quickdraw.withgoogle.com) | Jouer avec une IA qui reconnaît des dessins |
+| 🧠 Teachable Machine | [teachablemachine.withgoogle.com](https://teachablemachine.withgoogle.com) | Entraîner une IA avec sa webcam |
